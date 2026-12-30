@@ -30,7 +30,7 @@ Data: 2026-06-08 Stato: accettata Contesto: il free tier offre dieci gibibyte di
 
 ## ADR-008 — Separazione dei segreti su tre custodi
 
-Data: 2026-06-08 Stato: accettata Contesto: concentrare tutti i segreti in un unico contenitore renderebbe una sola compromissione catastrofica. Decisione: ripartire i segreti tra Vaultwarden (password e dati di login), Ente Auth (semi TOTP, incluso quello del secondo fattore di Vaultwarden) e una custodia offline (codici di recupero, chiave privata age, master password e passphrase nell'Excel cifrato). Nessun PIN bancario viene mai memorizzato in forma digitale. Motivazione: difesa in profondita; la compromissione di un custode non basta a ricostruire l'accesso completo. Conseguenze: la mappa dei segreti documenta ogni elemento, il suo custode e le dipendenze; alcune scelte di co-locazione (recovery code nell'Excel) sono trade-off consapevoli annotati.
+Data: 2026-06-08 Stato: accettata Contesto: concentrare tutti i segreti in un unico contenitore renderebbe una sola compromissione catastrofica. Decisione: ripartire i segreti tra Vaultwarden (password e dati di login), Ente Auth (semi TOTP, incluso quello del secondo fattore di Vaultwarden) e una custodia offline. Nessun PIN bancario viene mai memorizzato in forma digitale. Motivazione: difesa in profondita; la compromissione di un custode non basta a ricostruire l'accesso completo. Conseguenze: la mappa dei segreti documenta ogni elemento, il suo custode e le dipendenze; alcune scelte di co-locazione (recovery code nell'Excel) sono trade-off consapevoli annotati.
 
 ## ADR-009 — Sblocco dell'estensione Chrome tramite PIN locale
 
